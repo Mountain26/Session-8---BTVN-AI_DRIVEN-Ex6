@@ -1,0 +1,4 @@
+[submodule "group-fund"]
+	path = group-fund
+	url = https://github.com/Mountain26/Session-8---BTVN-AI_DRIVEN-Ex6.git
+	branch = main
